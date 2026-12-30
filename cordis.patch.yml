@@ -1,0 +1,11 @@
+# dsh-effort-autofill —— 新模型自动补推理强度档位。
+# 只看 llm-pi-ai 的 openai-completions 路由（中转站/自建网关）。
+# 同族继承；同族没有时退回该 provider 出现最多的档位映射，再不行用标准五档。
+- insert:
+    - id: dsh-effort-autofill
+      name: 'dsh-effort-autofill'
+      config:
+        enabled: true
+        pollMs: 1500
+        apis:
+          - openai-completions
